@@ -1,5 +1,5 @@
 {
- "key": "236e1f1f",
+ "key": "e33f88e4",
  "stars": 13,
  "contributions": 436,
  "repos": 16,
@@ -27,7 +27,7 @@
   ],
   [
    "CSS",
-   343741
+   344186
   ],
   [
    "QML",
@@ -133,9 +133,13 @@
    {
     "c": 1,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
     "today": true
    },
-   null,
    null
   ]
  ],
