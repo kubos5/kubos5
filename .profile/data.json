@@ -1,8 +1,8 @@
 {
- "key": "8c3bfe08",
+ "key": "fd13deca",
  "stars": 13,
- "contributions": 451,
- "repos": 16,
+ "contributions": 449,
+ "repos": 15,
  "followers": 1,
  "languages": [
   [
@@ -249,15 +249,6 @@
    "fork": false,
    "stars": 1,
    "language": "Rust",
-   "topics": []
-  },
-  {
-   "name": "MaterialChat",
-   "url": "https://github.com/kubos5/MaterialChat",
-   "text": "WhatsApp Client for Android, in Material 3 Expressive",
-   "fork": false,
-   "stars": 0,
-   "language": null,
    "topics": []
   },
   {
