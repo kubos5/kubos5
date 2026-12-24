@@ -1,33 +1,31 @@
 {
   "version": 1,
   "login": "kubos5",
-  "seed": "#5C7CFF",
-  "seedFromAvatar": false,
+  "seed": "#ACF7F6",
+  "seedFromAvatar": true,
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
   "order": [
     "hero",
     "about",
+    "socials",
     "wave",
     "projects",
     "stack",
     "stats",
-    "socials",
     "streak",
     "buttons"
   ],
   "hidden": [
-    "socials",
-    "streak",
-    "buttons"
+    "socials"
   ],
   "hero": {
     "greeting": "hey!! i'm",
     "name": "",
     "subtitle": "i do stuff",
     "typing": true,
-    "avatarShape": "cookie",
+    "avatarShape": "cookie12",
     "chips": [
       {
         "icon": "location_on",
@@ -39,23 +37,23 @@
       },
       {
         "icon": "code",
-        "label": "rust - swift - js - py"
+        "label": "rust, swift - js - py"
       }
     ]
   },
   "about": {
-    "title": "abt me",
+    "title": "About me",
     "items": [
       {
         "icon": "person",
-        "label": "14 yo. student & dev"
+        "label": "15 yo"
       },
       {
         "icon": "code",
-        "label": "mainly frontend"
+        "label": "student, dev & frontend deisgner"
       },
       {
-        "icon": "favorite",
+        "icon": "brand:claudecode",
         "label": "... yes i also use ai"
       }
     ]
@@ -72,7 +70,7 @@
           },
           {
             "icon": "brand:swift",
-            "label": "swift"
+            "label": "swift & swiftUI"
           }
         ]
       },
@@ -94,15 +92,23 @@
         "items": [
           {
             "icon": "brand:github",
-            "label": "github <3"
+            "label": "github<3"
           },
           {
-            "icon": "brand:archlinux",
-            "label": "arch (btw)"
+            "icon": "brand:claudecode",
+            "label": "claude code"
           },
           {
-            "icon": "brand:hyprland",
-            "label": "hyprland"
+            "icon": "brand:figma",
+            "label": "figma"
+          },
+          {
+            "icon": "brand:excalidraw",
+            "label": "excalidraw"
+          },
+          {
+            "icon": "brand:huggingface",
+            "label": "hugging face"
           }
         ]
       }
@@ -116,25 +122,25 @@
     ],
     "overrides": {
       "BCW": {
-        "icon": "book_ribbon",
-        "text": "classeviva client in material 3 expressive"
+        "text": "classeviva client in material 3 expressive",
+        "icon": "book_ribbon"
       },
       "spotr": {
-        "text": "tui spotify client made in rust"
+        "text": "tui spotify client, made in rust"
       }
     },
     "empty": "No description yet.",
-    "fork": "fork"
+    "fork": "Fork"
   },
   "stats": {
-    "title": "gh activity",
-    "stars": "stars",
-    "contributions": "contribs",
-    "repos": "repos",
-    "followers": "followers",
-    "calendar": "last 21d",
-    "weekdays": "smtwtfs",
-    "languages": "languages",
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
     "showLanguages": true
   },
   "streak": {
@@ -146,33 +152,33 @@
   "socials": {
     "items": [
       {
-        "icon": "brand:tiktok",
-        "url": "https://www.tiktok.com/@kubos_011"
+        "icon": "brand:huggingface",
+        "url": "https://huggingface.co/kubos5"
       },
       {
         "icon": "brand:discord",
-        "url": "https://discord.com/users/1073614527792418997"
+        "url": "https://discord.com/"
       },
       {
-        "icon": "brand:steam",
-        "url": "https://steamcommunity.com/profiles/76561199561842572/"
+        "icon": "brand:x",
+        "url": "https://x.com/"
       }
     ],
-    "variant": "icon",
-    "fill": "filled",
+    "variant": "chip",
+    "fill": "tonal",
     "card": false
   },
   "buttons": {
     "items": [
       {
         "icon": "language",
-        "label": "My website",
-        "url": "https://example.com",
+        "label": "website",
+        "url": "https://kubos5.com",
         "style": "filled"
       },
       {
         "icon": "book_2",
-        "label": "All repositories",
+        "label": "all repos",
         "url": "",
         "style": "tonal"
       }
