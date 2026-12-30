@@ -1,5 +1,5 @@
 {
- "key": "9779e61b",
+ "key": "af2424d",
  "stars": 13,
  "contributions": 470,
  "repos": 15,
@@ -123,16 +123,20 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 8,
+  "current": 0,
   "longest": 19
  },
  "pins": [
